@@ -48,37 +48,42 @@ Build a **Decision Tree Classifier** to predict whether a customer will subscrib
 
 ### Target Distribution
 
-![Target](images/target_distribution.png)
+<img width="1800" height="1200" alt="target_distribution" src="https://github.com/user-attachments/assets/061d6ab0-adf1-4fc4-a3e2-cd4984be1113" />
+
 
 ---
 
 ### Age Distribution
 
-![Age](images/age_distribution.png)
+<img width="2400" height="1500" alt="age_distribution" src="https://github.com/user-attachments/assets/4321bdfd-43a5-43eb-94a3-35bc5efcc4c9" />
+
 
 ---
 
 ### Correlation Heatmap
 
-![Heatmap](images/correlation_heatmap.png)
+<img width="4200" height="3000" alt="correlation_heatmap" src="https://github.com/user-attachments/assets/98e44fac-4a8e-4147-8a32-e66ea97299ef" />
 
 ---
 
 ### Decision Tree
 
-![Tree](images/decision_tree.png)
+<img width="7500" height="3600" alt="decision_tree" src="https://github.com/user-attachments/assets/199121f7-ba78-4455-8164-427105c2d25a" />
+
 
 ---
 
 ### Confusion Matrix
 
-![CM](images/confusion_matrix.png)
+<img width="1800" height="1500" alt="confusion_matrix" src="https://github.com/user-attachments/assets/d2c37841-244f-404a-87e2-7712565a85e8" />
+
 
 ---
 
 ### Feature Importance
 
-![Importance](images/feature_importance.png)
+<img width="2400" height="1800" alt="feature_importance" src="https://github.com/user-attachments/assets/6ee00fe2-46dd-4b66-af0f-a853767f54c2" />
+
 
 ---
 
@@ -142,7 +147,7 @@ https://github.com/Nageswararaokakarapathi
 
 LinkedIn
 
-(Add your LinkedIn URL here)
+www.linkedin.com/in/durganageswararao
 
 ---
 ⭐ If you found this project useful, feel free to star this repository.
